@@ -7,6 +7,7 @@ Personal repository of reusable Agent Skills for Product Management and personal
 ```text
 my-skills/
 ├── README.md
+├── sync.sh                     # Symlinks skills into Antigravity & Kimi Code
 └── skills/
     └── skill-creator/          # Guide for creating, testing, and refining skills
         ├── SKILL.md
@@ -14,6 +15,23 @@ my-skills/
             ├── best-practices.md
             ├── pm-patterns.md
             └── personal-creative-patterns.md
+```
+
+## Quick Setup (Mac / Linux)
+
+Clone once and run `./sync.sh` to symlink every skill into both **Antigravity** (`~/.gemini/config/skills/`) and **Kimi Code** (`~/.kimi/skills/`):
+
+```bash
+git clone https://github.com/Adekokoka/my-skills.git ~/my-skills
+cd ~/my-skills
+chmod +x sync.sh
+./sync.sh
+```
+
+Whenever you add or update skills on GitHub, sync all platforms with one command:
+
+```bash
+~/my-skills/sync.sh --pull
 ```
 
 ## Available Skills
