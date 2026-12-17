@@ -1,0 +1,31 @@
+# my-skills
+
+Personal repository of reusable Agent Skills for Product Management and personal/creative workflows (writing, socials, video, design, productivity), designed to work across platforms (Antigravity / Gemini, Kimi Code, Claude, and other Agent Skills-compatible tools).
+
+## Repository Structure
+
+```text
+my-skills/
+├── README.md
+└── skills/
+    └── skill-creator/          # Guide for creating, testing, and refining skills
+        ├── SKILL.md
+        └── references/
+            ├── best-practices.md
+            ├── pm-patterns.md
+            └── personal-creative-patterns.md
+```
+
+## Available Skills
+
+| Skill | Purpose |
+| :--- | :--- |
+| [`skill-creator`](./skills/skill-creator/SKILL.md) | Create, audit, test, and refine reusable skills (PM, personal, creative, or general) following cross-platform best practices. |
+
+## Cross-Platform Compatibility
+
+Every skill in `skills/<skill-name>/` follows the Agent Skills open standard:
+
+- **Antigravity / Gemini**: Workspace `.agents/skills/<skill-name>/` or global `~/.gemini/config/skills/<skill-name>/`
+- **Kimi Code**: Workspace `skills/<skill-name>/` or global `~/.kimi/skills/<skill-name>/` (or `~/.agents/skills/<skill-name>/`)
+- **Claude (Claude Code / Claude.ai)**: `~/.claude/skills/<skill-name>/` or zipped with `<skill-name>/` as the root folder for Claude.ai upload
