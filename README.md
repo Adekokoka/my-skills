@@ -24,7 +24,7 @@ my-skills/
     │   ├── SKILL.md
     │   └── references/
     │       └── devotion-voice-guide.md
-    └── ai-prd-suite/           # 5-skill Living AI PRD & Prompt Design Suite
+    └── ai-prd-suite/           # 6-skill Living AI PRD, Prompt Design & Audit Suite
         ├── prd-problem-scope/           # §1 Problem, Persona, Solution, Scope & KPIs
         │   ├── SKILL.md
         │   └── references/
@@ -47,10 +47,15 @@ my-skills/
         │   └── references/
         │       ├── ux-spec-template.md
         │       └── worked-example.md
-        └── ai-grc-evals-launch/         # §4 Security, Legal, Evals & Phased Rollout
+        ├── ai-grc-evals-launch/         # §4 Security, Legal, Evals & Phased Rollout
+        │   ├── SKILL.md
+        │   └── references/
+        │       ├── grc-evals-launch-template.md
+        │       └── worked-example.md
+        └── pm-adversarial-reviewer/     # Independent pre-build PRD & pre-ship UAT audit
             ├── SKILL.md
             └── references/
-                ├── grc-evals-launch-template.md
+                ├── audit-rubric.md
                 └── worked-example.md
 ```
 
@@ -83,6 +88,9 @@ Whenever you add or update skills on GitHub, sync all platforms with one command
 | [`ai-prompt-designer`](./skills/ai-prd-suite/ai-prompt-designer/SKILL.md) | Design versioned system, tool, subagent, classifier, maintenance, and error-feedback prompts into a separate `prompts/` folder linked from `§2`. |
 | [`design-conversational-ux`](./skills/ai-prd-suite/design-conversational-ux/SKILL.md) | Design UI surfaces, streaming/progress states, editable approval cards, clarification chips, interruption/undo UX, and memory controls for `§3` of `prd.md`. |
 | [`ai-grc-evals-launch`](./skills/ai-prd-suite/ai-grc-evals-launch/SKILL.md) | Define Security, Prompt-Injection Defenses, Privacy/PII, Legal/Compliance, AI Eval Suites, Fallbacks, and Phased Rollout for `§4` of `prd.md`. |
+| [`pm-adversarial-reviewer`](./skills/ai-prd-suite/pm-adversarial-reviewer/SKILL.md) | Independently audit a completed AI PRD (`prd.md` + `prompts/`) or staging build for contradictions, unguarded risks, missing edge cases, and weak evals. |
+
+> **Architectural Inspiration (`ai-prd-suite`):** The agentic design patterns codified in `skills/ai-prd-suite/` (single-loop orchestration, fail-closed tool contracts, layered permission tiers, KV-cache-aware prompt boundaries, multi-tier memory hygiene, and independent adversarial verification) were distilled from studying the public architectural case-study archive at [Anthropic-Leaked-Source-Code](https://github.com/Adekokoka/Anthropic-Leaked-Source-Code). All skill instructions, templates, and worked examples are clean-room PM frameworks.
 
 ## Cross-Platform Compatibility
 

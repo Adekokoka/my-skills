@@ -61,4 +61,4 @@ Once approved:
 1. Load `references/grc-evals-launch-template.md` (and `references/worked-example.md` for quality calibration).
 2. Write `§4. Security, Legal, Evals & Launch` into the target PRD file (default `prd.md`, preserving `§1`–`§3`). If running standalone and no `prd.md` exists yet, create it with the Living PRD header and mark `[x] §4 GRC, Evals & Launch`.
 3. Update the top progress bar in `prd.md` to `[x] §4 GRC, Evals & Launch` and update `Status` to `Ready for Cross-Functional Review`.
-4. Run a brief final consistency check across `§1`–`§4` (confirming every Tier 2/3 tool in `§2` has a matching UI card in `§3` and an eval/audit control in `§4`) and report any remaining open questions.
+4. Run a brief final consistency check across `§1`–`§4` (confirming every Tier 2/3 tool in `§2` has a matching UI card in `§3` and an eval/audit control in `§4`), report any remaining open questions, and recommend running **`pm-adversarial-reviewer`** as an independent pre-build sign-off audit.
