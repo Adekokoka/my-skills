@@ -9,12 +9,21 @@ my-skills/
 ├── README.md
 ├── sync.sh                     # Symlinks skills into Antigravity & Kimi Code
 └── skills/
-    └── skill-creator/          # Guide for creating, testing, and refining skills
+    ├── skill-creator/          # Guide for creating, testing, and refining skills
+    │   ├── SKILL.md
+    │   └── references/
+    │       ├── best-practices.md
+    │       ├── pm-patterns.md
+    │       └── personal-creative-patterns.md
+    ├── website-linkedin-writer/ # Website (adeolafolarin.com) & LinkedIn writing
+    │   ├── SKILL.md
+    │   └── references/
+    │       ├── voice-guide.md
+    │       └── format-templates.md
+    └── faith-ig-writer/        # Scripture-grounded Instagram devotionals
         ├── SKILL.md
         └── references/
-            ├── best-practices.md
-            ├── pm-patterns.md
-            └── personal-creative-patterns.md
+            └── devotion-voice-guide.md
 ```
 
 ## Quick Setup (Mac / Linux)
@@ -39,6 +48,8 @@ Whenever you add or update skills on GitHub, sync all platforms with one command
 | Skill | Purpose |
 | :--- | :--- |
 | [`skill-creator`](./skills/skill-creator/SKILL.md) | Create, audit, test, and refine reusable skills (PM, personal, creative, or general) following cross-platform best practices. |
+| [`website-linkedin-writer`](./skills/website-linkedin-writer/SKILL.md) | Draft, refine, and repurpose articles for `adeolafolarin.com` and LinkedIn/social posts in Adeola's practitioner voice. |
+| [`faith-ig-writer`](./skills/faith-ig-writer/SKILL.md) | Write scripture-grounded Instagram devotionals (250–380 words, KJV default, present-tense declarations) in Adeola's pastoral voice. |
 
 ## Cross-Platform Compatibility
 
