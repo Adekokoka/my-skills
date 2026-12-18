@@ -7,11 +7,12 @@ description: Design AI autonomy level, tool contracts, permission guardrails, me
 
 This skill owns **Section 2 (`Agentic Workflow Architecture`)** of a shared living `prd.md` document. It translates a clearly defined **Problem & Proposed Solution** into a disciplined, engineer-ready AI workflow architecture—*before* a single line of code is written.
 
-It works standalone or as Step 2 of the 4-skill AI PRD suite:
+It works standalone or as Step 2 of the 5-skill AI PRD suite (`skills/ai-prd-suite/`):
 1. `prd-problem-scope` (`§1`)
 2. `agentic-workflow-architect` (`§2` — **this skill**, reads `§1`)
-3. `design-conversational-ux` (`§3` — reads `§1` + `§2`)
-4. `ai-grc-evals-launch` (`§4` — reads `§1`–`§3`)
+3. `ai-prompt-designer` (`prompts/` — reads `§1` + `§2`)
+4. `design-conversational-ux` (`§3` — reads `§1` + `§2`)
+5. `ai-grc-evals-launch` (`§4` — reads `§1`–`§3`)
 
 ---
 
@@ -63,4 +64,4 @@ Once the user approves the architectural view:
 2. **Scale output to the Autonomy Verdict:** If the approved verdict is **Level 0 (No AI)**, **Level 1 (Single Prompt)**, or **Level 2 (Deterministic Workflow)**, keep `§2` lean — adapt the diagram to a simple pipeline and mark inapplicable subsections (e.g., Multi-Agent, Deferred ToolSearch, Compaction) as `"Not applicable"` in one line rather than forcing an agent-sized spec.
 3. Write `§2. Agentic Workflow Architecture` into the target PRD file (default `prd.md`, preserving `§1` and any existing `§3`–`§4` content). If running standalone and no `prd.md` exists yet, create it with the Living PRD header and mark `[x] §2 Agentic Workflow`.
 4. Ensure the **Cross-Functional Handoff Table** (`§2.8`) is populated so downstream skills (`design-conversational-ux` for `§3` and `ai-grc-evals-launch` for `§4`) pick up every UI and compliance implication automatically.
-5. Confirm completion and recommend running **`design-conversational-ux`** next to design `§3` directly from `§1` + `§2`.
+5. Confirm completion and recommend running **`ai-prompt-designer`** (to generate versioned prompt files in `prompts/`) and/or **`design-conversational-ux`** next to design `§3` directly from `§1` + `§2`.

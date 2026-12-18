@@ -59,9 +59,9 @@ for target_dir in "${TARGETS[@]}"; do
   fi
 
   found_any=false
-  for skill_path in "$SKILLS_SRC"/*; do
-    [ -d "$skill_path" ] || continue
-    [ -f "$skill_path/SKILL.md" ] || continue
+  while IFS= read -r skill_file; do
+    [ -f "$skill_file" ] || continue
+    skill_path="$(dirname "$skill_file")"
 
     found_any=true
     skill_name="$(basename "$skill_path")"
@@ -84,7 +84,7 @@ for target_dir in "${TARGETS[@]}"; do
         echo "  linked:  $skill_name -> $skill_path"
       fi
     fi
-  done
+  done < <(find "$SKILLS_SRC" -mindepth 2 -maxdepth 3 -name "SKILL.md" | sort)
 
   if [ "$found_any" = false ]; then
     echo "  (no skills with SKILL.md found in $SKILLS_SRC)"

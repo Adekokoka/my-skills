@@ -7,11 +7,12 @@ description: Define Problem, Target User, Proposed Solution, KPIs, MVP Scope, an
 
 This skill owns **Section 1 (`Problem & Scope`)** of a shared living `prd.md` document. Its job is to ensure the **problem, user, and proposed solution** are crystal clear before any AI architecture, UX design, or engineering begins.
 
-It is designed to work standalone or as Step 1 of the 4-skill AI PRD suite:
+It is designed to work standalone or as Step 1 of the 5-skill AI PRD suite (`skills/ai-prd-suite/`):
 1. `prd-problem-scope` (`§1` — **this skill**)
 2. `agentic-workflow-architect` (`§2` — reads `§1`)
-3. `design-conversational-ux` (`§3` — reads `§1` + `§2`)
-4. `ai-grc-evals-launch` (`§4` — reads `§1`–`§3`)
+3. `ai-prompt-designer` (`prompts/` — reads `§1` + `§2`)
+4. `design-conversational-ux` (`§3` — reads `§1` + `§2`)
+5. `ai-grc-evals-launch` (`§4` — reads `§1`–`§3`)
 
 ---
 

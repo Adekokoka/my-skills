@@ -7,11 +7,12 @@ description: Design AI UI surfaces, streaming states, editable approval cards, c
 
 This skill owns **Section 3 (`Design & Conversational UX`)** of a shared living `prd.md` document. It translates the product goals (`§1`) and agentic capability/guardrail model (`§2`) into concrete, high-trust user interfaces and conversational interaction patterns.
 
-It works standalone or as Step 3 of the 4-skill AI PRD suite:
+It works standalone or as part of the 5-skill AI PRD suite (`skills/ai-prd-suite/`):
 1. `prd-problem-scope` (`§1`)
 2. `agentic-workflow-architect` (`§2` — reads `§1`)
-3. `design-conversational-ux` (`§3` — **this skill**, reads `§1` + `§2`)
-4. `ai-grc-evals-launch` (`§4` — reads `§1`–`§3`)
+3. `ai-prompt-designer` (`prompts/` — reads `§1` + `§2`)
+4. `design-conversational-ux` (`§3` — **this skill**, reads `§1` + `§2`)
+5. `ai-grc-evals-launch` (`§4` — reads `§1`–`§3`)
 
 ---
 

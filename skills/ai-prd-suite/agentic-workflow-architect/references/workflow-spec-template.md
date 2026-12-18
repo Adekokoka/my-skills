@@ -75,3 +75,6 @@ flowchart TD
   - [High-stakes tools requiring immutable audit logs & step-up auth]
   - [PII/retention constraints for logs & memory]
   - [Top 5–10 critical failure modes that must become core eval cases]
+
+### 2.9 Prompt Artifacts *(Populated by `ai-prompt-designer`)*
+- **Prompt Inventory:** [`prompts/README.md`](./prompts/README.md) *(link created once prompt files are drafted)*

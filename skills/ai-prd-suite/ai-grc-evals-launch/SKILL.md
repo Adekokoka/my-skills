@@ -7,11 +7,12 @@ description: Define Security, prompt-injection defenses, PII/compliance, AI eval
 
 This skill owns **Section 4 (`Security, Legal, Evals & Launch`)** of a shared living `prd.md` document. It translates the product goals (`§1`), agentic architecture (`§2`), and UX surfaces (`§3`) into a concrete **Governance, Risk & Compliance (GRC)** posture, **AI Eval Suite**, **Observability & Fallback Plan**, and **Phased Rollout**.
 
-It works standalone or as Step 4 of the 4-skill AI PRD suite:
+It works standalone or as the final step of the 5-skill AI PRD suite (`skills/ai-prd-suite/`):
 1. `prd-problem-scope` (`§1`)
 2. `agentic-workflow-architect` (`§2` — reads `§1`)
-3. `design-conversational-ux` (`§3` — reads `§1` + `§2`)
-4. `ai-grc-evals-launch` (`§4` — **this skill**, reads `§1`–`§3`)
+3. `ai-prompt-designer` (`prompts/` — reads `§1` + `§2`)
+4. `design-conversational-ux` (`§3` — reads `§1` + `§2`)
+5. `ai-grc-evals-launch` (`§4` — **this skill**, reads `§1`–`§3` + `prompts/` if present)
 
 ---
 
@@ -28,7 +29,7 @@ It works standalone or as Step 4 of the 4-skill AI PRD suite:
 ## Workflow
 
 ### Phase 0: Intake & Context Extraction
-1. Read `prd.md` (`§1`, `§2`, and `§3`, especially `§1.2` Stakes, `§1.5` KPIs, `§2.5`–`§2.8` Guardrails/Handoffs, and `§3.5` Trust/Memory UI).
+1. Read `prd.md` (`§1`, `§2`, and `§3`, especially `§1.2` Stakes, `§1.5` KPIs, `§2.5`–`§2.8` Guardrails/Handoffs, and `§3.5` Trust/Memory UI), plus `prompts/README.md` if generated.
 2. Summarize the key risk surfaces and quality targets already implied by `§1`–`§3` in 4–5 bullets.
    - If run standalone without `prd.md`: ask for the product domain, data sensitivity, key AI actions, and launch stakes first.
 

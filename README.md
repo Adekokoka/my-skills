@@ -24,23 +24,29 @@ my-skills/
     │   ├── SKILL.md
     │   └── references/
     │       └── devotion-voice-guide.md
-    ├── prd-problem-scope/      # §1 Living PRD: Problem, Persona, Solution, Scope & KPIs
-    │   ├── SKILL.md
-    │   └── references/
-    │       └── problem-scope-template.md
-    ├── agentic-workflow-architect/ # §2 Living PRD: Agentic AI Workflow & Guardrails
-    │   ├── SKILL.md
-    │   └── references/
-    │       ├── framework-menu.md
-    │       └── workflow-spec-template.md
-    ├── design-conversational-ux/   # §3 Living PRD: AI UI Surfaces, Approvals & Streaming UX
-    │   ├── SKILL.md
-    │   └── references/
-    │       └── ux-spec-template.md
-    └── ai-grc-evals-launch/        # §4 Living PRD: Security, Legal, Evals & Phased Rollout
-        ├── SKILL.md
-        └── references/
-            └── grc-evals-launch-template.md
+    └── ai-prd-suite/           # 5-skill Living AI PRD & Prompt Design Suite
+        ├── prd-problem-scope/           # §1 Problem, Persona, Solution, Scope & KPIs
+        │   ├── SKILL.md
+        │   └── references/
+        │       └── problem-scope-template.md
+        ├── agentic-workflow-architect/  # §2 Agentic AI Workflow & Guardrails
+        │   ├── SKILL.md
+        │   └── references/
+        │       ├── framework-menu.md
+        │       └── workflow-spec-template.md
+        ├── ai-prompt-designer/          # Versioned prompts/ companion to §2
+        │   ├── SKILL.md
+        │   └── references/
+        │       ├── prompt-taxonomy.md
+        │       └── prompt-templates.md
+        ├── design-conversational-ux/    # §3 AI UI Surfaces, Approvals & Streaming UX
+        │   ├── SKILL.md
+        │   └── references/
+        │       └── ux-spec-template.md
+        └── ai-grc-evals-launch/         # §4 Security, Legal, Evals & Phased Rollout
+            ├── SKILL.md
+            └── references/
+                └── grc-evals-launch-template.md
 ```
 
 ## Quick Setup (Mac / Linux)
@@ -67,10 +73,11 @@ Whenever you add or update skills on GitHub, sync all platforms with one command
 | [`skill-creator`](./skills/skill-creator/SKILL.md) | Create, audit, test, and refine reusable skills (PM, personal, creative, or general) following cross-platform best practices. |
 | [`website-linkedin-writer`](./skills/website-linkedin-writer/SKILL.md) | Draft, refine, and repurpose articles for `adeolafolarin.com` and LinkedIn/social posts in Adeola's practitioner voice. |
 | [`faith-ig-writer`](./skills/faith-ig-writer/SKILL.md) | Write scripture-grounded Instagram devotionals (250–380 words, KJV default, present-tense declarations) in Adeola's pastoral voice. |
-| [`prd-problem-scope`](./skills/prd-problem-scope/SKILL.md) | Define Problem Statement, Target Persona, Proposed Solution, KPIs, and Explicit Non-Goals for `§1` of a shared living PRD (`prd.md`). |
-| [`agentic-workflow-architect`](./skills/agentic-workflow-architect/SKILL.md) | Design the Agentic AI workflow, autonomy level, tool contracts, permission guardrails, memory strategy, and cross-functional handoffs for `§2` of `prd.md`. |
-| [`design-conversational-ux`](./skills/design-conversational-ux/SKILL.md) | Design UI surfaces, streaming/progress states, editable approval cards, clarification chips, interruption/undo UX, and memory controls for `§3` of `prd.md`. |
-| [`ai-grc-evals-launch`](./skills/ai-grc-evals-launch/SKILL.md) | Define Security, Prompt-Injection Defenses, Privacy/PII, Legal/Compliance, AI Eval Suites, Fallbacks, and Phased Rollout for `§4` of `prd.md`. |
+| [`prd-problem-scope`](./skills/ai-prd-suite/prd-problem-scope/SKILL.md) | Define Problem Statement, Target Persona, Proposed Solution, KPIs, and Explicit Non-Goals for `§1` of a shared living PRD (`prd.md`). |
+| [`agentic-workflow-architect`](./skills/ai-prd-suite/agentic-workflow-architect/SKILL.md) | Design the Agentic AI workflow, autonomy level, tool contracts, permission guardrails, memory strategy, and cross-functional handoffs for `§2` of `prd.md`. |
+| [`ai-prompt-designer`](./skills/ai-prd-suite/ai-prompt-designer/SKILL.md) | Design versioned system, tool, subagent, classifier, maintenance, and error-feedback prompts into a separate `prompts/` folder linked from `§2`. |
+| [`design-conversational-ux`](./skills/ai-prd-suite/design-conversational-ux/SKILL.md) | Design UI surfaces, streaming/progress states, editable approval cards, clarification chips, interruption/undo UX, and memory controls for `§3` of `prd.md`. |
+| [`ai-grc-evals-launch`](./skills/ai-prd-suite/ai-grc-evals-launch/SKILL.md) | Define Security, Prompt-Injection Defenses, Privacy/PII, Legal/Compliance, AI Eval Suites, Fallbacks, and Phased Rollout for `§4` of `prd.md`. |
 
 ## Cross-Platform Compatibility
 
