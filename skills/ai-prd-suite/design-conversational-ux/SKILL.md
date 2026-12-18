@@ -62,7 +62,7 @@ Before writing `§3`, present a concise **UX Architecture Preview** in chat:
 
 ### Phase 3: Write `§3` to `prd.md`
 Once approved:
-1. Load `references/ux-spec-template.md`.
+1. Load `references/ux-spec-template.md` (and `references/worked-example.md` for quality calibration).
 2. Write `§3. Design & Conversational UX` into the target PRD file (default `prd.md`, preserving `§1`, `§2`, and any existing `§4` content). If running standalone and no `prd.md` exists yet, create it with the Living PRD header and mark `[x] §3 Design & UX`.
 3. If the user approved any `§3.6` UX pushback that changes a permission tier or tool behavior from `§2`, update `§2.5` in `prd.md` at the same time so `§2` and `§3` never contradict each other.
 4. Update the top progress bar in `prd.md` to `[x] §3 Design & UX`.

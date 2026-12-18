@@ -60,7 +60,7 @@ Before writing any files, present a concise **Prompt Architecture Plan** in chat
 
 ### Phase 3: Write `prompts/` Files & Link From `prd.md`
 Once approved:
-1. Load `references/prompt-templates.md` for clean, versioned file layouts.
+1. Load `references/prompt-templates.md` for clean, versioned file layouts (and `references/worked-example.md` for quality calibration).
 2. Create only the approved files under `prompts/` (e.g., `prompts/README.md`, `prompts/system-prompt.md`, `prompts/tools/<tool>.md`, `prompts/subagents/<role>.md`, `prompts/classifiers/<name>.md`, `prompts/maintenance/<job>.md`, `prompts/runtime-feedback.md`).
 3. If `prd.md` exists, add a brief **Prompt Artifacts** link list at the bottom of `§2` pointing to `prompts/README.md` (without bloating `prd.md` with raw prompt bodies).
 4. Summarize the created files and remind the user that every prompt should be tested against the eval suite defined in `§4` (`ai-grc-evals-launch`).

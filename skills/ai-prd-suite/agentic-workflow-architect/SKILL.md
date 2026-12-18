@@ -60,7 +60,7 @@ Before writing the full `§2` specification, present a **concise End-to-End Arch
 
 ### Phase 3: Write `§2` to `prd.md`
 Once the user approves the architectural view:
-1. Load `references/workflow-spec-template.md`.
+1. Load `references/workflow-spec-template.md` (and `references/worked-example.md` for quality and YAGNI calibration).
 2. **Scale output to the Autonomy Verdict:** If the approved verdict is **Level 0 (No AI)**, **Level 1 (Single Prompt)**, or **Level 2 (Deterministic Workflow)**, keep `§2` lean — adapt the diagram to a simple pipeline and mark inapplicable subsections (e.g., Multi-Agent, Deferred ToolSearch, Compaction) as `"Not applicable"` in one line rather than forcing an agent-sized spec.
 3. Write `§2. Agentic Workflow Architecture` into the target PRD file (default `prd.md`, preserving `§1` and any existing `§3`–`§4` content). If running standalone and no `prd.md` exists yet, create it with the Living PRD header and mark `[x] §2 Agentic Workflow`.
 4. Ensure the **Cross-Functional Handoff Table** (`§2.8`) is populated so downstream skills (`design-conversational-ux` for `§3` and `ai-grc-evals-launch` for `§4`) pick up every UI and compliance implication automatically.

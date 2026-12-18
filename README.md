@@ -28,25 +28,30 @@ my-skills/
         ├── prd-problem-scope/           # §1 Problem, Persona, Solution, Scope & KPIs
         │   ├── SKILL.md
         │   └── references/
-        │       └── problem-scope-template.md
+        │       ├── problem-scope-template.md
+        │       └── worked-example.md
         ├── agentic-workflow-architect/  # §2 Agentic AI Workflow & Guardrails
         │   ├── SKILL.md
         │   └── references/
         │       ├── framework-menu.md
-        │       └── workflow-spec-template.md
+        │       ├── workflow-spec-template.md
+        │       └── worked-example.md
         ├── ai-prompt-designer/          # Versioned prompts/ companion to §2
         │   ├── SKILL.md
         │   └── references/
         │       ├── prompt-taxonomy.md
-        │       └── prompt-templates.md
+        │       ├── prompt-templates.md
+        │       └── worked-example.md
         ├── design-conversational-ux/    # §3 AI UI Surfaces, Approvals & Streaming UX
         │   ├── SKILL.md
         │   └── references/
-        │       └── ux-spec-template.md
+        │       ├── ux-spec-template.md
+        │       └── worked-example.md
         └── ai-grc-evals-launch/         # §4 Security, Legal, Evals & Phased Rollout
             ├── SKILL.md
             └── references/
-                └── grc-evals-launch-template.md
+                ├── grc-evals-launch-template.md
+                └── worked-example.md
 ```
 
 ## Quick Setup (Mac / Linux)

@@ -58,7 +58,7 @@ Before writing into `prd.md`, present a concise **Problem & Scope Brief** in cha
 
 ### Phase 3: Write `§1` to `prd.md`
 Once approved:
-1. Confirm the target file path (default: `prd.md` in the current project root) and load `references/problem-scope-template.md`.
+1. Confirm the target file path (default: `prd.md` in the current project root) and load `references/problem-scope-template.md` (plus `references/worked-example.md` for quality calibration).
 2. Create or update the target PRD file (preserving any existing `§2`–`§4` content).
 3. Update the top progress bar to mark `[x] §1 Problem & Scope`.
 4. Confirm the file path and tell the user they are ready to run **`agentic-workflow-architect`** next to design `§2` directly from `§1`.
