@@ -6,13 +6,13 @@ Use the matching blueprint below based on the user's target platform.
 
 ## Mode A: Website Article (`adeolafolarin.com`)
 
-**Goal:** Clear, evergreen, practitioner-led essay or build reflection that rewards careful reading without feeling academic or bloated.
+**Goal:** Clear, evergreen, practitioner-led essay or build reflection rooted in *Less Is More* (**target length: 550–850 words**, zero em dashes `—`).
 
 ### Structure
-1. **Title**: Clear, specific, and grounded — often pairing a concept with the personal angle (e.g., *"[Topic]: How I Think About [Problem] Without [Trap]"* or *"[Project]: [What It Does / What I Learned]"*).
-2. **Opening (1–3 short paragraphs)**:
-   - Start with a real tension, workflow bottleneck, observation, or sharp contrast.
-   - Follow quickly with a plain framing sentence (*"This post is how I'm thinking about it..."* or *"Here is what held up in practice, and what didn't."*).
+1. **Title**: Clear, specific, and grounded (e.g., *"How I Think About Designing Agentic Workflows"* or *"[Project]: [What It Does / What I Learned]"*). Avoid stuffing job titles like "as a PM" into titles unless essential.
+2. **Opening (1–2 short paragraphs max, ~70–100 words)**:
+   - Start immediately with a concrete tension, build friction, observation, or sharp contrast.
+   - End the opening with a plain expectation-setting sentence so readers immediately know what the article covers.
 3. **Body Sections (3–5 conversational H2s)**:
    - Use direct thematic signposts (`First, the difference, plainly`, `What I built`, `The PM lesson`, `Why it works`) or numbered steps (`1. ...`, `2. ...`).
    - Write in **short-to-medium prose paragraphs (2–5 sentences)**.
@@ -40,7 +40,7 @@ Use the matching blueprint below based on the user's target platform.
 4. **Closing (1 line)**:
    - End cleanly with a grounded closing thought or a genuine, non-gimmicky question for peers (no *"Agree? 👇"*). Avoid hashtag clutter (0–3 relevant tags max, only if requested).
 
-**Target length:** ~120–250 words for standard LinkedIn posts (longer only if the story genuinely earns it).
+**Target length:** **120–180 words** (*Less Is More*; zero em dashes `—`).
 
 ---
 
@@ -49,4 +49,4 @@ Use the matching blueprint below based on the user's target platform.
 Do **not** write a bland summary (*"I just published a new blog post about X, read it here!"*). Instead:
 1. Extract **1–2 standalone angles** from the article (e.g., a single surprising failure, one core contrast like *model explains vs. code decides*, or the PM lesson).
 2. Write each LinkedIn post so it delivers complete value *on its own* in the feed.
-3. Add a natural, optional pointer at the end (*"I wrote up the full breakdown on adeolafolarin.com — link in comments."*).
+3. Add a natural, optional pointer at the end (*"Full breakdown linked in the comments."*).

@@ -1,5 +1,5 @@
 ---
-name: pm-adversarial-reviewer
+name: prd-6-adversarial-review
 description: Independently audit a completed AI PRD (prd.md + prompts/) or staging build to find contradictions, unguarded risks, missing edge cases, and weak evals before build or launch. Use before sign-off.
 ---
 
@@ -24,6 +24,7 @@ This skill is an **independent, read-only adversarial reviewer** for AI PRDs (`p
    - `VERDICT: PASS` — Zero blockers; cross-section consistency, guardrails, and evals verified.
    - `VERDICT: FAIL` — One or more concrete blockers found (with exact citations and required fixes).
    - `VERDICT: PARTIAL` — Only when required artifacts/environments were missing and could not be checked (never use `PARTIAL` to dodge a judgment call).
+6. **Less Is More:** Report findings concisely — group by severity, cite exact sections/lines, state the concrete fix, and skip filler so the PM can act fast without missing any real gap or blocker.
 
 ---
 

@@ -76,5 +76,5 @@ flowchart TD
   - [PII/retention constraints for logs & memory]
   - [Top 5–10 critical failure modes that must become core eval cases]
 
-### 2.9 Prompt Artifacts *(Populated by `ai-prompt-designer`)*
+### 2.9 Prompt Artifacts *(Populated by `prd-3-prompts`)*
 - **Prompt Inventory:** [`prompts/README.md`](./prompts/README.md) *(link created once prompt files are drafted)*

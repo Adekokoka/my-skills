@@ -32,7 +32,9 @@ Calibrate every draft against this guide. It is derived directly from published 
 ## 3. Spelling & Mechanics
 
 - **British / Commonwealth spelling**: Use `centre`, `behaviour`, `maths`, `practising`, `organise`, `realise`, `optimise`, `customise`, `analyse`, `programme` (for non-code programmes).
-- **Minimal punctuation drama**: Prefer clean periods, em-dashes or hyphens used sparingly, and rhetorical clarifying questions. Avoid excessive exclamation marks or emoji clutter.
+- **Never use em dashes (`—`)**: Em dashes feel AI-ish. Always use clean periods, commas, colons, semicolons, or parentheses instead.
+- **Minimal punctuation drama**: Prefer clean periods and occasional clarifying questions. Avoid excessive exclamation marks or emoji clutter.
+- **Less Is More**: Cut every sentence that does not earn its place. Website essays typically run **550–850 words**; LinkedIn posts run **120–180 words**.
 
 ---
 
@@ -42,6 +44,7 @@ Avoid generic AI writing patterns that immediately dilute Adeola's voice:
 - **No throat-clearing intros**: Never start with *"In today's fast-paced world..."*, *"In the age of AI..."*, *"Let's dive in"*, or *"Here's the thing:"*.
 - **No hype vocabulary**: Avoid *"game-changer"*, *"revolutionary"*, *"supercharge"*, *"unlock"*, *"delve"*, *"leverage"* (as filler), *"landscape"*, *"paradigm shift"*, or *"tapestry"*.
 - **No manufactured LinkedIn bro-tone**: Avoid fake vulnerability, single-word dramatic line breaks on every line, or engagement-bait closings (*"Agree? Comment YES below 👇"*).
+- **No repetitive job-title dropping**: Speak naturally to product builders, founders, and engineers without repeating *"as a PM"*, *"for PMs"*, or *"Product Managers"* in every section.
 - **No invented evidence**: Never fabricate user stories, percentages, or technical outcomes not supplied by Adeola.
 
 ---

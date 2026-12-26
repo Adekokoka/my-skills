@@ -48,7 +48,7 @@
 ---
 
 <!-- Downstream sections are populated sequentially by their respective skills:
-## 2. Agentic Workflow Architecture       (agentic-workflow-architect)
-## 3. Design & Conversational UX          (design-conversational-ux)
-## 4. Security, Legal, Evals & Launch     (ai-grc-evals-launch)
+## 2. Agentic Workflow Architecture       (prd-2-workflow-architecture)
+## 3. Design & Conversational UX          (prd-4-conversational-ux)
+## 4. Security, Legal, Evals & Launch     (prd-5-grc-evals-launch)
 -->

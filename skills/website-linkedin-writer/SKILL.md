@@ -36,7 +36,9 @@ When the user shares rough bullet points, a voice-note transcript, a build refle
 
 Follow `references/voice-guide.md` for tone and `references/format-templates.md` for structure:
 
-- **Sound like a practitioner, not a content marketer**: Open directly with a real tension, observation, or contrast — never a throat-clearing intro (*"In today's rapidly evolving AI landscape..."*).
+- **Sound like a practitioner, not a content marketer**: Open directly with a real tension, observation, or contrast, never a throat-clearing intro (*"In today's rapidly evolving AI landscape..."*). Speak naturally to founders, engineers, and product builders through the work itself rather than repeatedly mentioning `"PM"` or job titles.
+- **Never use em dashes (`—`)**: Em dashes feel AI-generated to Adeola. Use periods, commas, colons, semicolons, or parentheses instead.
+- **Less Is More (strict length discipline)**: Keep website articles tight (**550–850 words**, matching published pieces on `adeolafolarin.com`) with a **1–2 paragraph intro (~70–100 words)** that tells the reader clearly what to expect. Keep LinkedIn posts to **120–180 words**.
 - **Use British/Commonwealth spelling consistently**: `centre`, `behaviour`, `maths`, `practising`, `organise`, `realise`, `optimise`, `programme` (except in direct quotes or proper nouns/code).
 - **Preserve the user's real point of view**: Keep candid admissions, caveats, and principled trade-offs intact rather than smoothing them into generic "best practices."
 - **Match the platform's reading ergonomics**:
@@ -70,11 +72,12 @@ Follow `references/voice-guide.md` for tone and `references/format-templates.md`
 ## Step 4: Self-Check Before Responding
 
 Run these checks silently before delivering any draft:
-1. **Voice check**: Does this read like Adeola's calm, plainspoken practitioner voice — with zero AI clichés or hype words?
-2. **Spelling check**: Are British/Commonwealth spellings applied consistently (`centre`, `behaviour`, `maths`, etc.)?
-3. **Truthfulness check**: Are all anecdotes, technical details, and claims strictly grounded in the user's notes (with `[TBD]` markers for any gaps)?
-4. **Format check**: Does the website draft avoid bullet-point walls, and does the LinkedIn draft hook cleanly in the first 2 lines without clickbait?
-5. **Caveat & closing check**: Does it include honest nuance/limits where appropriate and end with a grounded, low-pressure takeaway?
+1. **Voice & title-drop check**: Does this read like Adeola's calm, plainspoken practitioner voice, with zero AI clichés and without repetitive `"PM"` / `"as a PM"` title-dropping?
+2. **No em-dash check**: Are there **zero** em dashes (`—`) anywhere in the draft?
+3. **Less-is-more length check**: Is the website draft **550–850 words** with a **1–2 paragraph intro** that sets clear expectations, and is the LinkedIn draft **120–180 words**?
+4. **Spelling check**: Are British/Commonwealth spellings applied consistently (`centre`, `behaviour`, `maths`, etc.)?
+5. **Truthfulness check**: Are all anecdotes, technical details, and claims strictly grounded in the user's notes (with `[TBD]` markers for any gaps)?
+6. **Format & closing check**: Does the website draft avoid bullet-point walls, hook cleanly on LinkedIn without clickbait, include honest nuance where appropriate, and end with a grounded takeaway?
 
 ---
 

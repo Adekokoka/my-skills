@@ -1,5 +1,5 @@
 ---
-name: design-conversational-ux
+name: prd-4-conversational-ux
 description: Design AI UI surfaces, streaming states, editable approval cards, clarification chips, undo/interrupts, and memory controls for §3 of prd.md. Use when translating AI workflows and guardrails into UX.
 ---
 
@@ -8,11 +8,11 @@ description: Design AI UI surfaces, streaming states, editable approval cards, c
 This skill owns **Section 3 (`Design & Conversational UX`)** of a shared living `prd.md` document. It translates the product goals (`§1`) and agentic capability/guardrail model (`§2`) into concrete, high-trust user interfaces and conversational interaction patterns.
 
 It works standalone or as part of the 5-skill AI PRD suite (`skills/ai-prd-suite/`):
-1. `prd-problem-scope` (`§1`)
-2. `agentic-workflow-architect` (`§2` — reads `§1`)
-3. `ai-prompt-designer` (`prompts/` — reads `§1` + `§2`)
-4. `design-conversational-ux` (`§3` — **this skill**, reads `§1` + `§2`)
-5. `ai-grc-evals-launch` (`§4` — reads `§1`–`§3`)
+1. `prd-1-problem-scope` (`§1`)
+2. `prd-2-workflow-architecture` (`§2` — reads `§1`)
+3. `prd-3-prompts` (`prompts/` — reads `§1` + `§2`)
+4. `prd-4-conversational-ux` (`§3` — **this skill**, reads `§1` + `§2`)
+5. `prd-5-grc-evals-launch` (`§4` — reads `§1`–`§3`)
 
 ---
 
@@ -27,6 +27,7 @@ It works standalone or as part of the 5-skill AI PRD suite (`skills/ai-prd-suite
 4. **Structured Choices Over Prose Walls:** For predictable ambiguities, design tappable choice chips (with a `(Recommended)` default first and an `"Other"` free-text option) rather than open-ended back-and-forth prose.
 5. **Healthy Pushback to `§2`:** If a `§2` guardrail creates excessive UX friction (e.g., asking confirmation on a harmless reversible edit), explicitly flag a recommended adjustment (such as `Auto-Allow + Undo Toast`) during Phase 2 alignment.
 6. **Align Before Writing `§3`:** Present a concise UX Flow & Component Map and wait for explicit approval before writing `§3` into `prd.md`.
+7. **Less Is More:** Keep `§3` crisp and scannable — prefer compact flows, wireframes, and tables over prose walls, removing repetition while preserving every state, approval control, error path, and constraint.
 
 ---
 
@@ -66,4 +67,4 @@ Once approved:
 2. Write `§3. Design & Conversational UX` into the target PRD file (default `prd.md`, preserving `§1`, `§2`, and any existing `§4` content). If running standalone and no `prd.md` exists yet, create it with the Living PRD header and mark `[x] §3 Design & UX`.
 3. If the user approved any `§3.6` UX pushback that changes a permission tier or tool behavior from `§2`, update `§2.5` in `prd.md` at the same time so `§2` and `§3` never contradict each other.
 4. Update the top progress bar in `prd.md` to `[x] §3 Design & UX`.
-5. Confirm completion and recommend running **`ai-grc-evals-launch`** next to complete `§4` directly from `§1`–`§3`.
+5. Confirm completion and recommend running **`prd-5-grc-evals-launch`** next to complete `§4` directly from `§1`–`§3`.

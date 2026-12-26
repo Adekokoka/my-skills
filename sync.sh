@@ -86,6 +86,26 @@ for target_dir in "${TARGETS[@]}"; do
     fi
   done < <(find "$SKILLS_SRC" -mindepth 2 -maxdepth 3 -name "SKILL.md" | sort)
 
+  # Remove broken symlinks that previously pointed into this repo (e.g. after renaming a skill)
+  if [ -d "$target_dir" ]; then
+    for existing in "$target_dir"/*; do
+      [ -L "$existing" ] || continue
+      if [ ! -e "$existing" ]; then
+        link_target="$(readlink "$existing")"
+        case "$link_target" in
+          "$SKILLS_SRC"/*)
+            if [ "$DRY_RUN" = true ]; then
+              echo "  [dry-run] remove stale symlink: $existing -> $link_target"
+            else
+              rm "$existing"
+              echo "  removed stale: $(basename "$existing")"
+            fi
+            ;;
+        esac
+      fi
+    done
+  fi
+
   if [ "$found_any" = false ]; then
     echo "  (no skills with SKILL.md found in $SKILLS_SRC)"
   fi

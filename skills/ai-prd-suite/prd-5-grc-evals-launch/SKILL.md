@@ -1,5 +1,5 @@
 ---
-name: ai-grc-evals-launch
+name: prd-5-grc-evals-launch
 description: Define Security, prompt-injection defenses, PII/compliance, AI eval pass bars, fallbacks, and phased rollout for §4 of prd.md. Use when finalizing launch readiness and quality gates for an AI feature.
 ---
 
@@ -8,11 +8,11 @@ description: Define Security, prompt-injection defenses, PII/compliance, AI eval
 This skill owns **Section 4 (`Security, Legal, Evals & Launch`)** of a shared living `prd.md` document. It translates the product goals (`§1`), agentic architecture (`§2`), and UX surfaces (`§3`) into a concrete **Governance, Risk & Compliance (GRC)** posture, **AI Eval Suite**, **Observability & Fallback Plan**, and **Phased Rollout**.
 
 It works standalone or as the final step of the 5-skill AI PRD suite (`skills/ai-prd-suite/`):
-1. `prd-problem-scope` (`§1`)
-2. `agentic-workflow-architect` (`§2` — reads `§1`)
-3. `ai-prompt-designer` (`prompts/` — reads `§1` + `§2`)
-4. `design-conversational-ux` (`§3` — reads `§1` + `§2`)
-5. `ai-grc-evals-launch` (`§4` — **this skill**, reads `§1`–`§3` + `prompts/` if present)
+1. `prd-1-problem-scope` (`§1`)
+2. `prd-2-workflow-architecture` (`§2` — reads `§1`)
+3. `prd-3-prompts` (`prompts/` — reads `§1` + `§2`)
+4. `prd-4-conversational-ux` (`§3` — reads `§1` + `§2`)
+5. `prd-5-grc-evals-launch` (`§4` — **this skill**, reads `§1`–`§3` + `prompts/` if present)
 
 ---
 
@@ -23,6 +23,7 @@ It works standalone or as the final step of the 5-skill AI PRD suite (`skills/ai
 3. **Evals Are the New Acceptance Criteria:** Never ship an AI feature with vague criteria like *"responses should be helpful."* Define concrete eval categories, sample counts, and quantitative pass bars that gate launch.
 4. **Plan for LLM Failure on Day 1:** Every production AI feature must specify model-outage fallbacks, kill-switches, and split latency/cost telemetry before launch.
 5. **Align Before Writing `§4`:** Present a concise Risk, Eval & Launch Readiness Summary and wait for explicit approval before writing `§4` into `prd.md`.
+6. **Less Is More:** Keep `§4` lean and decision-ready — cut boilerplate and repetition, favor compact tables over prose walls, and retain every material risk, eval pass bar, fallback, and rollout gate.
 
 ---
 
@@ -61,4 +62,4 @@ Once approved:
 1. Load `references/grc-evals-launch-template.md` (and `references/worked-example.md` for quality calibration).
 2. Write `§4. Security, Legal, Evals & Launch` into the target PRD file (default `prd.md`, preserving `§1`–`§3`). If running standalone and no `prd.md` exists yet, create it with the Living PRD header and mark `[x] §4 GRC, Evals & Launch`.
 3. Update the top progress bar in `prd.md` to `[x] §4 GRC, Evals & Launch` and update `Status` to `Ready for Cross-Functional Review`.
-4. Run a brief final consistency check across `§1`–`§4` (confirming every Tier 2/3 tool in `§2` has a matching UI card in `§3` and an eval/audit control in `§4`), report any remaining open questions, and recommend running **`pm-adversarial-reviewer`** as an independent pre-build sign-off audit.
+4. Run a brief final consistency check across `§1`–`§4` (confirming every Tier 2/3 tool in `§2` has a matching UI card in `§3` and an eval/audit control in `§4`), report any remaining open questions, and recommend running **`prd-6-adversarial-review`** as an independent pre-build sign-off audit.

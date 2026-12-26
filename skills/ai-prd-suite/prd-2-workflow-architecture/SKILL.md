@@ -1,5 +1,5 @@
 ---
-name: agentic-workflow-architect
+name: prd-2-workflow-architecture
 description: Design AI autonomy level, tool contracts, permission guardrails, memory, and handoffs for §2 of prd.md before coding. Use when scoping an AI workflow vs. agent or defining tool and approval boundaries.
 ---
 
@@ -8,11 +8,11 @@ description: Design AI autonomy level, tool contracts, permission guardrails, me
 This skill owns **Section 2 (`Agentic Workflow Architecture`)** of a shared living `prd.md` document. It translates a clearly defined **Problem & Proposed Solution** into a disciplined, engineer-ready AI workflow architecture—*before* a single line of code is written.
 
 It works standalone or as Step 2 of the 5-skill AI PRD suite (`skills/ai-prd-suite/`):
-1. `prd-problem-scope` (`§1`)
-2. `agentic-workflow-architect` (`§2` — **this skill**, reads `§1`)
-3. `ai-prompt-designer` (`prompts/` — reads `§1` + `§2`)
-4. `design-conversational-ux` (`§3` — reads `§1` + `§2`)
-5. `ai-grc-evals-launch` (`§4` — reads `§1`–`§3`)
+1. `prd-1-problem-scope` (`§1`)
+2. `prd-2-workflow-architecture` (`§2` — **this skill**, reads `§1`)
+3. `prd-3-prompts` (`prompts/` — reads `§1` + `§2`)
+4. `prd-4-conversational-ux` (`§3` — reads `§1` + `§2`)
+5. `prd-5-grc-evals-launch` (`§4` — reads `§1`–`§3`)
 
 ---
 
@@ -23,6 +23,7 @@ It works standalone or as Step 2 of the 5-skill AI PRD suite (`skills/ai-prd-sui
 3. **Never Re-Ask What `§1` Already Answered:** Extract persona, stakes, user journey, constraints, and non-goals directly from `§1`. Only interview the user on technical, trust, capability, and operational gaps.
 4. **Prompts Are UX; Deterministic Code Is Security:** Never rely on prompt instructions alone to prevent destructive, irreversible, or unauthorized actions. Always enforce hard boundaries in code (validation, permission tiers, circuit breakers).
 5. **Align on the Architecture View Before Writing `§2`:** Present a concise end-to-end visual architecture diagram + 1-page summary and wait for explicit user approval before generating the full `§2` specification.
+6. **Less Is More:** Keep both the alignment view and final `§2` crisp and scannable — cut filler and repetition, favor diagrams/tables/tight bullets over prose walls, and never drop relevant decisions, guardrails, or open risks.
 
 ---
 
@@ -63,5 +64,5 @@ Once the user approves the architectural view:
 1. Load `references/workflow-spec-template.md` (and `references/worked-example.md` for quality and YAGNI calibration).
 2. **Scale output to the Autonomy Verdict:** If the approved verdict is **Level 0 (No AI)**, **Level 1 (Single Prompt)**, or **Level 2 (Deterministic Workflow)**, keep `§2` lean — adapt the diagram to a simple pipeline and mark inapplicable subsections (e.g., Multi-Agent, Deferred ToolSearch, Compaction) as `"Not applicable"` in one line rather than forcing an agent-sized spec.
 3. Write `§2. Agentic Workflow Architecture` into the target PRD file (default `prd.md`, preserving `§1` and any existing `§3`–`§4` content). If running standalone and no `prd.md` exists yet, create it with the Living PRD header and mark `[x] §2 Agentic Workflow`.
-4. Ensure the **Cross-Functional Handoff Table** (`§2.8`) is populated so downstream skills (`design-conversational-ux` for `§3` and `ai-grc-evals-launch` for `§4`) pick up every UI and compliance implication automatically.
-5. Confirm completion and recommend running **`ai-prompt-designer`** (to generate versioned prompt files in `prompts/`) and/or **`design-conversational-ux`** next to design `§3` directly from `§1` + `§2`.
+4. Ensure the **Cross-Functional Handoff Table** (`§2.8`) is populated so downstream skills (`prd-4-conversational-ux` for `§3` and `prd-5-grc-evals-launch` for `§4`) pick up every UI and compliance implication automatically.
+5. Confirm completion and recommend running **`prd-3-prompts`** (to generate versioned prompt files in `prompts/`) and/or **`prd-4-conversational-ux`** next to design `§3` directly from `§1` + `§2`.

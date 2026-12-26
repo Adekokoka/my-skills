@@ -1,5 +1,5 @@
 ---
-name: prd-problem-scope
+name: prd-1-problem-scope
 description: Define Problem, Target User, Proposed Solution, KPIs, MVP Scope, and Non-Goals for §1 of a living PRD (prd.md). Use when starting a PRD or sharpening an idea before designing AI workflows or UX.
 ---
 
@@ -8,11 +8,11 @@ description: Define Problem, Target User, Proposed Solution, KPIs, MVP Scope, an
 This skill owns **Section 1 (`Problem & Scope`)** of a shared living `prd.md` document. Its job is to ensure the **problem, user, and proposed solution** are crystal clear before any AI architecture, UX design, or engineering begins.
 
 It is designed to work standalone or as Step 1 of the 5-skill AI PRD suite (`skills/ai-prd-suite/`):
-1. `prd-problem-scope` (`§1` — **this skill**)
-2. `agentic-workflow-architect` (`§2` — reads `§1`)
-3. `ai-prompt-designer` (`prompts/` — reads `§1` + `§2`)
-4. `design-conversational-ux` (`§3` — reads `§1` + `§2`)
-5. `ai-grc-evals-launch` (`§4` — reads `§1`–`§3`)
+1. `prd-1-problem-scope` (`§1` — **this skill**)
+2. `prd-2-workflow-architecture` (`§2` — reads `§1`)
+3. `prd-3-prompts` (`prompts/` — reads `§1` + `§2`)
+4. `prd-4-conversational-ux` (`§3` — reads `§1` + `§2`)
+5. `prd-5-grc-evals-launch` (`§4` — reads `§1`–`§3`)
 
 ---
 
@@ -22,6 +22,7 @@ It is designed to work standalone or as Step 1 of the 5-skill AI PRD suite (`ski
 - **Read first, ask only what is missing:** If the user pastes rough notes, a pitch, or an existing draft `prd.md`, extract everything already clear and only ask targeted questions for genuine gaps.
 - **Sharp non-goals prevent scope creep:** Every `§1` MUST include explicit **Non-Goals (Out of Scope for v1)** so downstream architecture and design stay lean.
 - **Align before writing:** Never generate the full `§1` section without first getting explicit sign-off on a concise 1-page Strategy Brief.
+- **Less is more:** Keep every draft and final section crisp, scannable, and high-signal — cut repetition and prose filler, use tight bullets/tables, and preserve every relevant fact, constraint, metric, and non-goal.
 
 ---
 
@@ -61,4 +62,4 @@ Once approved:
 1. Confirm the target file path (default: `prd.md` in the current project root) and load `references/problem-scope-template.md` (plus `references/worked-example.md` for quality calibration).
 2. Create or update the target PRD file (preserving any existing `§2`–`§4` content).
 3. Update the top progress bar to mark `[x] §1 Problem & Scope`.
-4. Confirm the file path and tell the user they are ready to run **`agentic-workflow-architect`** next to design `§2` directly from `§1`.
+4. Confirm the file path and tell the user they are ready to run **`prd-2-workflow-architecture`** next to design `§2` directly from `§1`.
